@@ -1,0 +1,5 @@
+{
+  "name": "HBGCC Enforcement Hub",
+  "description": "An app for moderators to upload evidence (screenshots, text), analyze it against HBGCC rules using Gemini, and receive structured moderation decisions with copy-ready Discord messages.",
+  "requestFramePermissions": []
+}
