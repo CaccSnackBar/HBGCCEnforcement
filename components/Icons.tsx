@@ -43,15 +43,30 @@ export const ChevronDownIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) 
     </Icon>
 );
 
-export const LogoIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
-  <Icon {...props} viewBox="0 0 24 24" fill="currentColor" stroke="none" strokeWidth={0}>
-    <path fillRule="evenodd" d="M10.5 3.75a2.25 2.25 0 00-2.05 3.402A2.25 2.25 0 008.25 9h7.5a2.25 2.25 0 001.8-3.848A2.25 2.25 0 0013.5 3.75h-3zm-3.75 6a2.25 2.25 0 00-2.25 2.25v6a2.25 2.25 0 002.25 2.25h10.5a2.25 2.25 0 002.25-2.25v-6a2.25 2.25 0 00-2.25-2.25H6.75z" clipRule="evenodd" />
+export const CommandIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+  <Icon {...props} viewBox="0 0 24 24" fill="currentColor" stroke="none">
+    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+    <path d="M12 10.5c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5zm0-4c-.83 0-1.5.67-1.5 1.5S11.17 9.5 12 9.5s1.5-.67 1.5-1.5S12.83 6.5 12 6.5zm0 8c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5zm4.5-4c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5zm-9 0c-.83 0-1.5.67-1.5 1.5s.67 1.5 1.5 1.5 1.5-.67 1.5-1.5-.67-1.5-1.5-1.5z" />
   </Icon>
 );
 
-export const SparklesIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+export const ShieldIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+  <Icon {...props} viewBox="0 0 24 24" fill="currentColor" stroke="none">
+    <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+  </Icon>
+);
+
+export const RebelIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+  <Icon {...props} viewBox="0 0 24 24" fill="currentColor" stroke="none">
+    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.12 13.19l-1.06-1.06-1.06 1.06c-.39.39-1.02.39-1.41 0l-1.06-1.06-1.06 1.06c-.39.39-1.02.39-1.41 0l-1.06-1.06L7.88 16.2c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l1.06-1.06 1.06 1.06c.39.39 1.02.39 1.41 0l1.06-1.06 1.06 1.06c.39.39 1.02.39 1.41 0 .39-.39.39-1.02 0-1.41zM12 11c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/>
+  </Icon>
+);
+
+
+export const LightsaberIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
   <Icon {...props} strokeWidth={1.5}>
-    <path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM16.898 20.572L16.5 21.75l-.398-1.178a3.375 3.375 0 00-2.456-2.456L12.5 17.25l1.178-.398a3.375 3.375 0 002.456-2.456L16.5 13.5l.398 1.178a3.375 3.375 0 002.456 2.456l1.178.398-1.178.398a3.375 3.375 0 00-2.456 2.456z" />
+    <path strokeLinecap="round" strokeLinejoin="round" d="M15.362 5.214l-8.485 8.486m8.485-8.486L12 2.25 8.638 5.614M15.362 5.214L18.75 8.6l-8.485 8.486m0 0L6.375 21.75 3 18.375l8.486-8.486z" />
+    <path strokeLinecap="round" strokeLinejoin="round" d="M9.75 21.75h4.5" />
   </Icon>
 );
 
@@ -77,4 +92,10 @@ export const LoadingSpinner: React.FC<React.SVGProps<SVGSVGElement>> = (props) =
     >
       <path d="M21 12a9 9 0 1 1-6.219-8.56" />
     </svg>
+);
+
+export const ResetIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+  <Icon {...props}>
+    <path strokeLinecap="round" strokeLinejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0011.664 0l3.18-3.185m-7.874 9.012h4.992v-.001M2.985 4.356v4.992m0 0h4.992m-4.993 0l3.181-3.183a8.25 8.25 0 0111.664 0l3.18 3.185" />
+  </Icon>
 );

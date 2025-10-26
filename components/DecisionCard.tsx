@@ -30,18 +30,18 @@ export const DecisionCard: React.FC<DecisionCardProps> = ({ overall }) => {
   const severityStyles = getSeverityStyles(overall.primary_severity);
   
   return (
-    <div className="bg-[#1c1c22] p-5 rounded-lg border border-gray-700/50">
-      <h2 className="text-lg font-bold text-white mb-4">Decision</h2>
+    <div className="bg-[#1c1c22] p-5 rounded-lg border border-gray-800">
+      <h2 className="text-lg font-bold text-white mb-4 uppercase tracking-wider">Judgment</h2>
       
       <div className="space-y-4">
         <div className="flex justify-between items-center">
-          <span className="text-sm text-gray-400">Primary Severity</span>
+          <span className="text-sm text-gray-400">Threat Level</span>
           <span className={`px-3 py-1 text-sm font-bold rounded-full ${severityStyles}`}>
             {overall.primary_severity}
           </span>
         </div>
         <div className="flex justify-between items-center">
-          <span className="text-sm text-gray-400">Recommended Action</span>
+          <span className="text-sm text-gray-400">Directive</span>
           <span className="font-semibold text-white">{overall.recommended_action}</span>
         </div>
         <div className="flex justify-between items-center">
@@ -54,8 +54,8 @@ export const DecisionCard: React.FC<DecisionCardProps> = ({ overall }) => {
         <div className="mt-5 p-3 rounded-md bg-yellow-900/20 border border-yellow-500/50 flex items-start gap-3">
           <AlertIcon className="h-5 w-5 text-yellow-400 mt-0.5 flex-shrink-0" />
           <div>
-            <h4 className="font-bold text-yellow-300">Human Review Required</h4>
-            <p className="text-sm text-yellow-400">The model flagged this case as ambiguous or complex. Please review carefully.</p>
+            <h4 className="font-bold text-yellow-300">Manual Override Required</h4>
+            <p className="text-sm text-yellow-400">Analysis inconclusive. This case requires direct review by command.</p>
           </div>
         </div>
       )}

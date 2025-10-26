@@ -1,3 +1,4 @@
+// Types for Enforcement Mode
 export interface Match {
   rule_id: string;
   rule_title: string;
@@ -25,4 +26,22 @@ export interface DecisionResponse {
   overall: OverallDecision;
   matches: Match[];
   evidence_summary: string;
+}
+
+
+// Types for Appeal Mode
+export interface AppealDecision {
+  is_punishment_justified: boolean;
+  confidence: number;
+  reasoning: string;
+  cited_rules: Array<{
+    rule_id: string;
+    rule_title: string;
+    explanation: string;
+  }>;
+  recommendation_for_player: string;
+}
+
+export interface AppealResponse {
+  appeal_assessment: AppealDecision;
 }

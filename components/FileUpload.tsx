@@ -5,9 +5,10 @@ interface FileUploadProps {
   files: File[];
   setFiles: React.Dispatch<React.SetStateAction<File[]>>;
   disabled: boolean;
+  accentColor: 'red' | 'blue';
 }
 
-export const FileUpload: React.FC<FileUploadProps> = ({ files, setFiles, disabled }) => {
+export const FileUpload: React.FC<FileUploadProps> = ({ files, setFiles, disabled, accentColor }) => {
   const [isDragging, setIsDragging] = useState(false);
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -23,7 +24,6 @@ export const FileUpload: React.FC<FileUploadProps> = ({ files, setFiles, disable
     setIsDragging(false);
     if (disabled) return;
     if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
-      // FIX: Explicitly type `file` as `File` to fix "Property 'type' does not exist on type 'unknown'" error.
       const newFiles = Array.from(e.dataTransfer.files).filter((file: File) => file.type.startsWith('image/'));
       setFiles(prev => [...prev, ...newFiles].slice(0, 10));
     }
@@ -44,20 +44,33 @@ export const FileUpload: React.FC<FileUploadProps> = ({ files, setFiles, disable
     setFiles(prev => prev.filter((_, i) => i !== index));
   };
 
+  const accentClasses = {
+    red: {
+      border: 'border-red-500',
+      bg: 'bg-red-500/10',
+      text: 'text-red-400',
+    },
+    blue: {
+      border: 'border-blue-500',
+      bg: 'bg-blue-500/10',
+      text: 'text-blue-400',
+    }
+  };
+
   return (
-    <div className="bg-[#1c1c22] p-4 rounded-lg border border-gray-700/50">
+    <div className="bg-[#1c1c22] p-4 rounded-lg border border-gray-800">
       <div
         onDrop={handleDrop}
         onDragEnter={handleDragEvents}
         onDragOver={handleDragEvents}
         onDragLeave={handleDragEvents}
         className={`relative flex flex-col items-center justify-center p-6 border-2 border-dashed rounded-md transition-colors ${
-          isDragging ? 'border-[#d4af37] bg-[#d4af37]/10' : 'border-gray-600'
+          isDragging ? `${accentClasses[accentColor].border} ${accentClasses[accentColor].bg}` : 'border-gray-700'
         } ${disabled ? 'cursor-not-allowed opacity-50' : 'cursor-pointer'}`}
       >
         <UploadIcon className="h-10 w-10 text-gray-500 mb-2" />
         <p className="text-sm font-medium text-gray-400">
-          <span className="text-[#d4af37]">Click to upload</span> or drag and drop
+          <span className={`${accentClasses[accentColor].text}`}>Click to upload</span> or drag and drop
         </p>
         <p className="text-xs text-gray-500">PNG or JPG (max 10 files)</p>
         <input
